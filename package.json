@@ -1,0 +1,17 @@
+{
+    "name": "kodbank-app",
+    "version": "1.0.0",
+    "description": "Banking Simulation App",
+    "scripts": {
+        "start:backend": "cd backend && node server.js",
+        "start:frontend": "cd frontend && npm run dev",
+        "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+        "start": "npm run start:backend"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}
